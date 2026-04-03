@@ -122,7 +122,7 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
     }
 
     private func setupTemplates(with image: UIImage) {
-        // Stocker l'image pour les mises à jour ultérieures
+        // Store the image for future updates
         self.downloadedImage = image
 
         // Tab 1 : CPListImageRowItem with N CPListImageRowItemRowElement
@@ -148,6 +148,6 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
         // CPTabBarTemplate with 2 tabs
         let tabBar = CPTabBarTemplate(templates: [tab1Template, tab2Template])
         self.tabBarTemplate = tabBar
-        interfaceController?.setRootTemplate(tabBar, animated: true)
+        interfaceController?.setRootTemplate(tabBar, animated: false)
     }
 }

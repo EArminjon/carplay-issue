@@ -17,7 +17,7 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
 
             // --- CPListImageRowItem elements ---
-            Text("Éléments dans CPListImageRowItem")
+            Text("Elements in CPListImageRowItem")
                 .font(.headline)
 
             Text("\(carPlayState.elementCount)")
@@ -28,7 +28,7 @@ struct ContentView: View {
                 Button {
                     carPlayState.removeElement()
                 } label: {
-                    Label("Retirer", systemImage: "minus.circle.fill")
+                    Label("Remove", systemImage: "minus.circle.fill")
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
@@ -38,7 +38,7 @@ struct ContentView: View {
                 Button {
                     carPlayState.addElement()
                 } label: {
-                    Label("Ajouter", systemImage: "plus.circle.fill")
+                    Label("Add", systemImage: "plus.circle.fill")
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
@@ -49,7 +49,7 @@ struct ContentView: View {
             Button {
                 carPlayState.triggerLastElementUpdate()
             } label: {
-                Label("Mettre à jour le dernier élément", systemImage: "clock.arrow.circlepath")
+                Label("Update last element", systemImage: "clock.arrow.circlepath")
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
@@ -59,7 +59,7 @@ struct ContentView: View {
             Button {
                 carPlayState.triggerFirstElementUpdate()
             } label: {
-                Label("Mettre à jour le premier élément", systemImage: "clock.arrow.circlepath")
+                Label("Update first element", systemImage: "clock.arrow.circlepath")
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
